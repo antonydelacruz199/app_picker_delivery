@@ -1,0 +1,67 @@
+# ==================================================
+# MegaMarket - Módulo Android Picker / Delivery
+# Colocar este archivo dentro de picker/
+# ==================================================
+
+# Android Studio e IntelliJ
+.idea/
+*.iml
+
+# Gradle y Kotlin (generados localmente)
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# SDK y configuración local
+local.properties
+
+# Compilados Android
+*.apk
+*.aab
+*.ap_
+*.aar
+*.dex
+*.class
+
+# Archivos nativos y temporales
+.externalNativeBuild/
+.cxx/
+.captures/
+captures/
+*.hprof
+*.log
+*.tmp
+*.swp
+*~
+
+# Datos temporales y bases exportadas
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Secretos, firma y variables de entorno
+.env
+.env.*
+!.env.example
+secrets/
+**/secrets/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+**/google-services.json
+
+# Herramientas y sistema operativo
+.cursor/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# NO ignorar src/, res/, build.gradle.kts, proguard-rules.pro
+# ni otros archivos fuente necesarios para compilar.
+# Si estos archivos ya estaban registrados en Git, .gitignore
+# no los elimina automáticamente del índice.
